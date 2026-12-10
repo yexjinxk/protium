@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>프로티움사이언스 CDAMO</title>
-    <!-- 파비콘 -->
     <link rel="shortcut icon" href="./imgs/favicon/favicon.ico">
     <link rel="apple-touch-icon" sizes="57x57" href="./imgs/favicon/apple-icon-57x57.png">
     <link rel="apple-touch-icon" sizes="60x60" href="./imgs/favicon/apple-icon-60x60.png">
@@ -21,9 +20,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="./imgs/favicon/favicon-16x16.png">
     <link rel="manifest" href="./imgs/favicon/manifest.json">
     <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="msapplication-TileImage" content="./imgs/favicon/ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
-    <!-- style -->
     <link rel="stylesheet" href="./css/common.css"><!-- header, footer -->
     <link rel="stylesheet" href="./css/style.css"><!-- container -->
 </head>
@@ -36,10 +34,10 @@
             <div class="language">
                 <ul>
                     <li class="on">
-                        <a href="#" alt="한글">KOR</a>
+                        <a href="#">KOR</a>
                     </li>
                     <li>
-                        <a href="#" alt="영문">ENG</a>
+                        <a href="#">ENG</a>
                     </li>
                 </ul>
             </div>
@@ -48,7 +46,7 @@
                 </div>
                 <p class="contact">CONTACT</p>
             </a>
-            <a href="#" class="gnb_all_menu"><img src="./imgs/menu.png" alt="주요메뉴" /></a>
+            <a href="#" class="gnb_all_menu" role="button" aria-controls="sitemap" aria-expanded="false"><img src="./imgs/menu.png" alt="주요메뉴" /></a>
             <div class="gnb-area">
                 <div class="gnb-wrap">
                     <ul class="gnb-nav">
@@ -127,6 +125,13 @@
             </div>
         </div>
     </header>
+    <!-- PC 전체 메뉴(사이트맵): 햄버거 버튼으로 열림, 내용은 헤더 GNB(.gnb-nav)에서 js/script.js 가 생성 -->
+    <div class="sitemap" id="sitemap" role="dialog" aria-modal="true" aria-label="전체 메뉴" aria-hidden="true">
+        <button type="button" class="sitemap-close" aria-label="전체 메뉴 닫기">
+            <svg viewBox="0 0 25 25" aria-hidden="true" focusable="false"><g fill="#000"><circle cx="2.5" cy="2.5" r="2.2"/><circle cx="9.5" cy="9" r="2.2"/><circle cx="16" cy="15.5" r="2.2"/><circle cx="22.5" cy="22" r="2.2"/><circle cx="22.5" cy="2.5" r="2.2"/><circle cx="16" cy="9" r="2.2"/><circle cx="9.5" cy="15.5" r="2.2"/><circle cx="2.5" cy="22" r="2.2"/></g></svg>
+        </button>
+        <div class="sitemap-inner"></div>
+    </div>
     <div class="headbg"></div>
     <div id="container">
         <section id="sec1">
@@ -147,7 +152,7 @@
             <div class="main_visual">
                 <img src="./imgs/section1/main_visual1.jpg" alt="메인화면">
             </div>
-            <a href="#">
+            <a href="#sec2" aria-label="다음 섹션으로 이동">
                 <div class="btn-scroll">
                     <img src="./imgs/section1/scroll_visual.png" alt="scroll">
                 </div>
@@ -313,7 +318,6 @@
                             </div>
                         </li>
                     </ul>
-        
                 </div>
                 <div class="control">
                     <a href="#" class="btn-prev"><img src="./imgs/section2/arrow_left.png" alt="이전"></a>
@@ -389,7 +393,7 @@
                     </ul>
                 </div>
                 <div class="control">
-                    <a href="#" class="btn-prev"><img src="./imgs/section3/arrow_left.png" alt="이전"></a></a>
+                    <a href="#" class="btn-prev"><img src="./imgs/section3/arrow_left.png" alt="이전"></a>
                     <a href="#" class="btn-next"><img src="./imgs/section3/arrow_right.png" alt="다음"></a>
                 </div>
             </div>
@@ -488,7 +492,7 @@
                 </div>
             </div>
         </section>
-        <footer id="footer" alt="사이트 정보, 저작권 표시 등">
+        <footer id="footer">
             <div class="foot_wrap">
                 <div class="top">
                     <h1>
@@ -526,11 +530,11 @@
                         <div>
                             <dl>
                                 <dt>Tel</dt>
-                                <dl>031-606-9000</dl>
+                                <dd>031-606-9000</dd>
                             </dl>
                             <dl>
                                 <dt>Fax</dt>
-                                <dl>031-627-9400</dl>
+                                <dd>031-627-9400</dd>
                             </dl>
                         </div>
                     </div>
@@ -541,8 +545,8 @@
             </div>
         </footer>
     </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/script.js"></script>
 </body>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"
-    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-<script src="./js/script.js"></script>
 </html>
